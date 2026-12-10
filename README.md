@@ -1,2 +1,2 @@
-# permutation-quest
-Game Pembelajaran Matematika Permutasi
+# limit aljabar
+Game Pembelajaran Matematika Limit Aljabar
